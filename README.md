@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Archana Kolli — Personal Portfolio
 
 > A fully responsive, animated personal portfolio website built with React + Vite + Tailwind CSS + Framer Motion.
@@ -164,3 +165,6 @@ const handleSubmit = async (e) => {
 ## 📄 License
 
 MIT — feel free to use this as inspiration. Credit appreciated!
+=======
+# MyPortfolio
+>>>>>>> d452cb2d2e54e9afb2454b6a26223b2bab407919
